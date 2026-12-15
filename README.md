@@ -26,7 +26,7 @@ Then ask, for example: "How is my budget this month?", "How much did I spend on 
 - **Claude Code**:
 
 ```
-/plugin install 1capital --marketplace 1capitalapp/1capital-claude-plugin
+/plugin install onecapital --marketplace 1capitalapp/1capital-claude-plugin
 ```
 
 ## Data
