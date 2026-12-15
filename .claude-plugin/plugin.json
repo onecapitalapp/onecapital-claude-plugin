@@ -5,9 +5,12 @@
   "description": "Your budget from the 1Capital app in Claude: a budget check-in for your morning brief, monthly reviews, expense search, your emergency fund and rental income. Read-only: Claude sees the budget the 1Capital app syncs and can't change it.",
   "author": {
     "name": "OneCapital",
-    "url": "https://sites.google.com/view/1capital-privacy"
+    "url": "https://github.com/onecapitalapp"
   },
-  "homepage": "https://sites.google.com/view/1capital-privacy",
+  "homepage": "https://github.com/onecapitalapp/onecapital-claude-plugin",
+  "repository": "https://github.com/onecapitalapp/onecapital-claude-plugin",
+  "documentationUrl": "https://github.com/onecapitalapp/onecapital-claude-plugin#readme",
+  "supportUrl": "https://github.com/onecapitalapp/onecapital-claude-plugin/issues",
   "privacyPolicyUrl": "https://sites.google.com/view/1capital-privacy",
   "license": "MIT",
   "keywords": [
