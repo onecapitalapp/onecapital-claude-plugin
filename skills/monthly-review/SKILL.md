@@ -24,6 +24,7 @@ description: Review a month of the user's 1Capital budget. Use when the user ask
 - **Largest expenses.** The top three from `largest_expenses`.
 - **Recurring.** `recurring.total` and `recurring.count`, and whether they grew.
 - **Rental properties.** When `rentals` is present, the month's rent, rental costs and net income.
+- **Emergency fund and investments.** In two lines at most: the month's change in the emergency fund (`get_cushion`, `history`) and in investments (`get_investments`, `history`), and the month's passive income (`get_passive_income`). Skip what the user doesn't keep in 1Capital.
 
 ## Watch for
 

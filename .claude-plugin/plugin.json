@@ -1,8 +1,8 @@
 {
   "name": "onecapital",
   "displayName": "OneCapital",
-  "version": "1.0.0",
-  "description": "Your budget from the 1Capital app in Claude: a budget check-in for your morning brief, monthly reviews, expense search, your emergency fund and rental income. Read-only: Claude sees the budget the 1Capital app syncs and can't change it.",
+  "version": "1.1.0",
+  "description": "Your money from the 1Capital app in Claude: a check-in for your morning brief, alerts, monthly reviews, expense search, your emergency fund, investments, passive income and net worth. Read-only: Claude sees what the 1Capital app syncs and can't change it.",
   "author": {
     "name": "OneCapital",
     "url": "https://github.com/onecapitalapp"
@@ -18,6 +18,9 @@
     "personal-finance",
     "expenses",
     "emergency-fund",
+    "investments",
+    "net-worth",
+    "passive-income",
     "rental-income"
   ]
 }

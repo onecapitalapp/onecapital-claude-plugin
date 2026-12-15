@@ -4,13 +4,13 @@
     "name": "OneCapital"
   },
   "metadata": {
-    "description": "The OneCapital plugin for Claude: your personal budget from the 1Capital app, read-only."
+    "description": "The OneCapital plugin for Claude: your budget, emergency fund and investments from the 1Capital app, read-only."
   },
   "plugins": [
     {
       "name": "onecapital",
       "source": "./",
-      "description": "Your budget from the 1Capital app in Claude: a budget check-in for your morning brief, monthly reviews, expense search, your emergency fund and rental income. Read-only."
+      "description": "Your money from the 1Capital app in Claude: a check-in for your morning brief, alerts, monthly reviews, expense search, your emergency fund, investments, passive income and net worth. Read-only."
     }
   ]
 }
