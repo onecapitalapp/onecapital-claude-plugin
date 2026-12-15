@@ -1,8 +1,8 @@
 {
   "name": "onecapital",
-  "displayName": "1Capital",
+  "displayName": "OneCapital",
   "version": "1.0.0",
-  "description": "Your 1Capital budget in Claude: a budget check-in for your morning brief, monthly reviews, expense search, your emergency fund and rental income. Read-only: Claude sees the budget the 1Capital app syncs and can't change it.",
+  "description": "Your budget from the 1Capital app in Claude: a budget check-in for your morning brief, monthly reviews, expense search, your emergency fund and rental income. Read-only: Claude sees the budget the 1Capital app syncs and can't change it.",
   "author": {
     "name": "OneCapital",
     "url": "https://sites.google.com/view/1capital-privacy"
