@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "1capital": {
+      "type": "http",
+      "url": "https://onecapital-mcp.danil-volosatov.workers.dev/mcp"
+    }
+  }
+}
