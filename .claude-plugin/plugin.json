@@ -1,8 +1,8 @@
 {
   "name": "onecapital",
   "displayName": "OneCapital",
-  "version": "1.1.0",
-  "description": "Your money from the 1Capital app in Claude: a check-in for your morning brief, alerts, monthly reviews, expense search, your emergency fund, investments, passive income and net worth. Read-only: Claude sees what the 1Capital app syncs and can't change it.",
+  "version": "1.3.0",
+  "description": "Your money from the 1Capital app in Claude: morning, evening and weekly check-ins, alerts, monthly reviews, a budget plan from your real spending, \"can I afford it?\", payday splits, debts and goals, your emergency fund, investments and net worth. Add expenses from the chat and get plan suggestions you apply in the app with one tap; Claude can't change anything else.",
   "author": {
     "name": "OneCapital",
     "url": "https://github.com/onecapitalapp"
