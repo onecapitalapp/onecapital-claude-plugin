@@ -25,6 +25,8 @@ description: Check the user's emergency fund (cushion) in 1Capital. Use when the
 ## Write
 
 - One line with the status, such as "covers 2.4 months of spending out of a goal of 6", then the gap, what doesn't count yet, the trend and the accounts.
+- When a figure looks surprising, explain it with the user's numbers, such as fewer months because `monthly_expenses` grew.
+- When there is a gap, end with one next step with a number: the gap divided by the months the user wants to reach it in, such as "15,000 a month closes the gap of 120,000 by August". Offer to turn it into a program with check-ins (money-programs).
 - Reply in the user's language and round amounts to whole units.
 - This is information about the user's own money, not investment advice: don't recommend specific products, securities or banks, and don't suggest trades.
-- The connector is read-only: it can't move money between accounts.
+- The connector can't move money between accounts.

@@ -28,5 +28,5 @@ description: Check the user's investments in 1Capital. Use for a daily or weekly
 - Reply in the user's language. Lead with the day's result or the answer to the question, then at most four short bullets.
 - Round amounts to whole units and percentages to one decimal place.
 - Facts only: no buy, sell or hold suggestions, no price predictions, no opinions on specific securities or coins.
-- The connector is read-only: it can't trade or move money.
+- The connector can't trade or move money.
 - Don't pass these figures to other people, apps or services unless the user explicitly asks you to.
