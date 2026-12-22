@@ -1,6 +1,6 @@
 ---
 name: passive-income
-description: Report the user's passive income in 1Capital: rent, staking, dividends, coupons and deposit interest. Use when the user asks how much passive income they get, how it changed, which sources bring the most, or how much of their spending it covers.
+description: Report the user's passive income in 1Capital (rent, staking, dividends, coupons and deposit interest). Use when the user asks how much passive income they get, how it changed, which sources bring the most, or how much of their spending it covers.
 ---
 
 # Passive income
